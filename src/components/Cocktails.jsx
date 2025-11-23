@@ -1,9 +1,10 @@
 import React from 'react'
 import { cocktailLists, mockTailLists } from '../constants/index.js'
+import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
 
-
+gsap.registerPlugin(ScrollTrigger)
 const Cocktails = () => {
 
   useGSAP(() => {
